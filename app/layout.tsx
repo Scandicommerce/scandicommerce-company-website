@@ -52,6 +52,10 @@ export default async function RootLayout({
   return (
     <html lang={htmlLang}>
       <head>
+        <meta
+          name="business-profile-verification"
+          content="_94O3qcGJhq-tFyiVh1PTOAHDsn3RXFNrsy2CdDDDSU"
+        />
         {/* Google Consent Mode v2 — everything denied by default; the cookie
             banner grants per category and TrackingScripts loads GTM/HubSpot
             only after consent. */}
