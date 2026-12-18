@@ -34,13 +34,13 @@ export default function PackageMatrix({ prices }: { prices?: Partial<Record<Pack
         </div>
 
         {/* Desktop table */}
-        <div className="hidden overflow-hidden rounded-lg border border-sc-ink-100 bg-white md:block">
-          <table className="w-full border-collapse text-left">
-            <thead className="sticky top-14 z-10 bg-white lg:top-[62px]">
-              <tr className="border-b border-sc-ink-100">
-                <th scope="col" className="w-[46%] px-5 py-4 text-xs font-semibold uppercase tracking-[0.12em] text-sc-ink-500">Tjeneste</th>
+        <div className="hidden overflow-clip rounded-lg border border-sc-ink-100 bg-white md:block">
+          <table className="w-full border-separate border-spacing-0 text-left">
+            <thead>
+              <tr>
+                <th scope="col" className="sticky top-[62px] z-10 w-[46%] border-b border-sc-ink-100 bg-white px-5 py-4 text-xs font-semibold uppercase tracking-[0.12em] text-sc-ink-500 lg:top-[62px]">Tjeneste</th>
                 {cards.map((c) => (
-                  <th key={c.tier} scope="col" className="px-4 py-4 text-center align-bottom">
+                  <th key={c.tier} scope="col" className="sticky top-[62px] z-10 border-b border-sc-ink-100 bg-white px-4 py-4 text-center align-bottom lg:top-[62px]">
                     <div className="text-[17px] font-bold text-sc-ink-900">{c.name}</div>
                     <div className="font-mono text-[13px] text-sc-ink-500">{prices?.[c.tier] ?? c.price}<span className="font-sans"> /mnd</span></div>
                   </th>
@@ -56,14 +56,14 @@ export default function PackageMatrix({ prices }: { prices?: Partial<Record<Pack
                       <th scope="rowgroup" colSpan={1 + cards.length} className="px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.12em] text-sc-cyan-700">{section}</th>
                     </tr>
                     {rows.map((s) => (
-                      <tr key={s.id} className="border-t border-sc-ink-100 align-top">
-                        <th scope="row" className="px-5 py-3.5 font-normal">
+                      <tr key={s.id} className="align-top">
+                        <th scope="row" className="border-t border-sc-ink-100 px-5 py-3.5 font-normal">
                           <div className="text-[15px] font-semibold text-sc-ink-900">{s.name}</div>
                           <div className="mt-0.5 text-[13px] leading-snug text-sc-ink-600">{s.text}</div>
                           {s.limit && <div className="mt-1 text-[12px] leading-snug text-sc-ink-400">Omfang: {s.limit}</div>}
                         </th>
                         {cards.map((c) => (
-                          <td key={c.tier} className="px-4 py-3.5 text-center">
+                          <td key={c.tier} className="border-t border-sc-ink-100 px-4 py-3.5 text-center">
                             <Check on={tierIndex(c.tier) >= tierIndex(s.tier)} first={c.tier === s.tier} />
                           </td>
                         ))}
