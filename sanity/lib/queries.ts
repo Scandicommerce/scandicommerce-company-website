@@ -163,6 +163,14 @@ export const landingPageQuery = groq`
         headline,
         body
       },
+      _type == "reviewsSection" => {
+        eyebrow,
+        title,
+        subtitle,
+        featuredReviewer,
+        ctaText,
+        ctaLink
+      },
       _type == "blogTeaserSection" => {
         eyebrow,
         title,
@@ -315,6 +323,14 @@ export const homepageQuery = groq`
       _type == "technicalDepthSection" => {
         headline,
         body
+      },
+      _type == "reviewsSection" => {
+        eyebrow,
+        title,
+        subtitle,
+        featuredReviewer,
+        ctaText,
+        ctaLink
       },
       _type == "blogTeaserSection" => {
         eyebrow,

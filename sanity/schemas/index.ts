@@ -45,6 +45,7 @@ import {
   ctaSection,
   technicalDepthSection,
   homepageTestimonialSection,
+  reviewsSection,
   blogTeaserSection,
 } from "./components";
 import {
@@ -262,6 +263,7 @@ export const schemaTypes = [
   ctaSection,
   technicalDepthSection,
   homepageTestimonialSection,
+  reviewsSection,
   blogTeaserSection,
 
   workPageHeroSection,

@@ -9,4 +9,5 @@ export { partnersSection } from "./partnersSection";
 export { ctaSection } from "./ctaSection";
 export { technicalDepthSection } from "./technicalDepthSection";
 export { homepageTestimonialSection } from "./homepageTestimonialSection";
+export { reviewsSection } from "./reviewsSection";
 export { blogTeaserSection } from "./blogTeaserSection";

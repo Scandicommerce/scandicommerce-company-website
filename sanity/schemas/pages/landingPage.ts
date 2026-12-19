@@ -50,6 +50,7 @@ export const landingPage = defineType({
         defineArrayMember({ type: "servicesShowcaseSection" }),
         defineArrayMember({ type: "resultsSection" }),
         defineArrayMember({ type: "homepageTestimonialSection" }),
+        defineArrayMember({ type: "reviewsSection" }),
         defineArrayMember({ type: "processSection" }),
         defineArrayMember({ type: "partnersSection" }),
         defineArrayMember({ type: "ctaSection" }),
