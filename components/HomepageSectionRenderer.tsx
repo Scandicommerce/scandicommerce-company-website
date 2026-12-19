@@ -10,6 +10,7 @@ import TechnicalDepth from '@/components/sections/homepage/TechnicalDepth'
 import BlogTeaser, { type TeaserPost } from '@/components/sections/homepage/BlogTeaser'
 import NewsletterSignupBlock, { type NewsletterSignupData } from '@/components/sections/newsletter/NewsletterSignupBlock'
 import Testimonial from '@/components/sections/services/shopify_development/Testimonial'
+import Reviews from '@/components/sections/homepage/Reviews'
 import type { HomepageSectionBlock, HomepageServicesShowcasePayload } from '@/lib/homepageSections'
 
 type PackagesFallback = {
@@ -102,6 +103,8 @@ export function HomepageSectionRenderer({
                 testimonial={rest as Parameters<typeof Testimonial>[0]['testimonial']}
               />
             )
+          case 'reviewsSection':
+            return <Reviews key={_key} data={rest as Parameters<typeof Reviews>[0]['data']} lang={lang} />
           case 'processSection':
             return <HowWeWork key={_key} process={rest as Parameters<typeof HowWeWork>[0]['process']} lang={lang} />
           case 'partnersSection':
