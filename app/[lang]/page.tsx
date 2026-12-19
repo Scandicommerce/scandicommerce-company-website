@@ -82,6 +82,17 @@ export async function generateMetadata({
   })
 }
 
+/**
+ * Partner Directory reviews go after the case-study results unless the CMS
+ * already places a `reviewsSection` block (then the editor's placement wins).
+ */
+function withReviewsSection(sections: HomepageSectionBlock[]): HomepageSectionBlock[] {
+  if (sections.some((s) => s._type === 'reviewsSection')) return sections
+  const block = { _type: 'reviewsSection', _key: 'reviews-default' } as HomepageSectionBlock
+  const i = sections.findIndex((s) => s._type === 'resultsSection')
+  return i === -1 ? [...sections, block] : [...sections.slice(0, i + 1), block, ...sections.slice(i + 1)]
+}
+
 export default async function Home({
   params,
 }: {
@@ -96,13 +107,13 @@ export default async function Home({
     getQueryParams({}, language),
     { next: { revalidate: 0 } }
   ).catch(() => [] as TeaserPost[])
-  const sections = normalizePageSections('landingPage', homepage)
+  const sections = withReviewsSection(normalizePageSections('landingPage', homepage) as HomepageSectionBlock[])
 
   return (
     <div className="flex flex-col min-h-screen">
       <HeaderWrapper />
       <main className="flex-grow">
-        <HomepageSectionRenderer sections={sections as HomepageSectionBlock[]} allPackages={allPackages} latestPosts={latestPosts} lang={language} />
+        <HomepageSectionRenderer sections={sections} allPackages={allPackages} latestPosts={latestPosts} lang={language} />
       </main>
       <FooterWrapper />
     </div>

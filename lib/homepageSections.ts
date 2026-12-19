@@ -15,6 +15,16 @@ export type HomepageSectionBlock =
   | ({ _type: "technicalDepthSection"; _key: string } & TechnicalDepthPayload)
   | ({ _type: "blogTeaserSection"; _key: string } & HomepageBlogTeaserPayload)
   | ({ _type: "newsletterSignup"; _key: string } & NewsletterSignupPayload)
+  | ({ _type: "reviewsSection"; _key: string } & HomepageReviewsPayload)
+
+export interface HomepageReviewsPayload {
+  eyebrow?: string
+  title?: string
+  subtitle?: string
+  featuredReviewer?: string
+  ctaText?: string
+  ctaLink?: string
+}
 
 export interface NewsletterSignupPayload {
   variant?: string

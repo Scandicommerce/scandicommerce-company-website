@@ -20,6 +20,7 @@ import { buildFaqPageSchema } from '@/lib/schema/faq'
 import { getSchemaInLanguageTag } from '@/lib/schema/inLanguage'
 import { shouldSuppressMarketingJsonLd } from '@/lib/schema/marketingSchema'
 import { buildLocalBusinessNode, buildOrganizationNode, organizationSchemaId } from '@/lib/schema/organization'
+import { buildReviewSchemaFields } from '@/lib/reviews'
 import { ORGANIZATION_BRAND_NAME, ORGANIZATION_SERVICE_PACKAGES } from '@/lib/schema/organizationConfig'
 import { toPlainTextForSchema } from '@/lib/schema/plainText'
 import {
@@ -243,10 +244,18 @@ export async function buildPageJsonLdNodes(): Promise<JsonLdObject[]> {
   if (!pathTrim) {
     const ws = buildWebSiteSchema({ origin, url: pageUrl })
     if (ws) nodes.push(stripContext(ws))
+    // Partner Directory reviews: on the ProfessionalService node where it exists
+    // (.no), otherwise on the Organization node, so ratings attach to one entity.
+    const reviewFields = buildReviewSchemaFields()
+    let reviewTarget: JsonLdObject | undefined = nodes.find((n) => n['@type'] === 'Organization')
     if (site.key === 'no') {
       const lb = buildLocalBusinessNode(origin)
-      if (lb) nodes.push(lb)
+      if (lb) {
+        nodes.push(lb)
+        reviewTarget = lb
+      }
     }
+    if (reviewTarget) Object.assign(reviewTarget, reviewFields)
     const homeDoc = await loadPageDoc('', language, null)
     const routeNodes = await buildRouteStructuredSchemasFromPageDoc({
       origin,
