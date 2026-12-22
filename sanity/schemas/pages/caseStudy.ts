@@ -295,7 +295,36 @@ export const caseStudy = defineType({
       title: "Tags",
       type: "array",
       group: "content",
-      of: [defineArrayMember({ type: "string" })],
+      description:
+        "Shown as chips on the case page and on the cards on /kundecaser. Same structure as blog posts. Older plain-text tags show as invalid: remove them and add them again here.",
+      of: [
+        defineArrayMember({
+          type: "object",
+          fields: [
+            defineField({
+              name: "label",
+              title: "Label",
+              type: "string",
+              validation: (r) => r.required(),
+            }),
+            defineField({
+              name: "isPrimary",
+              title: "Primary Tag",
+              type: "boolean",
+              initialValue: false,
+            }),
+          ],
+          preview: {
+            select: { title: "label", isPrimary: "isPrimary" },
+            prepare({ title, isPrimary }) {
+              return {
+                title: title || "Tag",
+                subtitle: isPrimary ? "Primary" : "Secondary",
+              };
+            },
+          },
+        }),
+      ],
     }),
 
     // ── Sidebar metadata ──

@@ -988,7 +988,8 @@ export const caseStudyPostsQuery = groq`
     "slug": slug.current,
     "excerpt": coalesce(description, excerpt),
     "imageUrl": coalesce(featuredImage.asset->url, image.asset->url),
-    publishedAt
+    publishedAt,
+    tags
   }
 `;
 

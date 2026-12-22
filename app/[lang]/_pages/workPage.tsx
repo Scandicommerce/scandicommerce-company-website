@@ -8,6 +8,7 @@ import { getLanguageFromParams } from '@/lib/language'
 import { normalizePageSections } from '@/lib/sanity/pageBuilderLegacy'
 import type { CaseCard } from '@/components/sections/work/CaseStudiesGrid'
 import type { CasePost } from '@/components/sections/work/CaseStudies'
+import { tagLabels, type RawTag } from '@/lib/caseTags'
 
 interface WorkPageData {
   _id: string
@@ -20,12 +21,14 @@ interface WorkPageData {
 export default async function WorkPage({ params }: { params: Promise<{ lang: string; slug?: string }> }) {
   const { lang } = await params
   const language = getLanguageFromParams({ lang })
-  const [pageData, allCases, casePosts]: [WorkPageData, CaseCard[], CasePost[]] = await Promise.all([
+  const [pageData, rawCases, casePosts]: [WorkPageData, (Omit<CaseCard, 'tags'> & { tags?: RawTag[] })[], CasePost[]] = await Promise.all([
     sanityPageFetch(workPageQuery, getQueryParams({}, language), { next: { revalidate: 0 } }),
     sanityPageFetch(caseStudyCardsQuery, getQueryParams({}, language), { next: { revalidate: 0 } }),
     sanityPageFetch(caseStudyPostsQuery, {}, { next: { revalidate: 0 } }),
   ])
 
+  // Case-study tags are { label, isPrimary } objects (older documents: strings).
+  const allCases: CaseCard[] = (rawCases ?? []).map((c) => ({ ...c, tags: tagLabels(c.tags) }))
   const sections = normalizePageSections('workPage', pageData)
 
   return (
