@@ -2,6 +2,7 @@ import Image from "next/image";
 import { sanityImg } from '@/lib/sanityImage'
 import Link from "next/link";
 import { workIndexHref } from "@/lib/routes";
+import { isCaseMarkerTag } from "@/lib/caseTags";
 
 interface CaseStudyHeroProps {
   title: string;
@@ -9,6 +10,8 @@ interface CaseStudyHeroProps {
   heroImage?: { url: string; alt?: string; metadata?: { dimensions?: { width: number; height: number } } } | null;
   industry?: string | null;
   pakke?: string | null;
+  /** Document-level tags[] labels, primary first (same chips as the case cards). */
+  tags?: string[];
   /** Last breadcrumb segment — partner name or short title */
   breadcrumbLeaf?: string | null;
   /** Page language (drives the index link and label). */
@@ -21,9 +24,13 @@ export default function CaseStudyHero({
   heroImage,
   industry,
   pakke,
+  tags = [],
   breadcrumbLeaf,
   language = "no",
 }: CaseStudyHeroProps) {
+  // Skip tags that repeat a chip already shown, and the bare "Case study" marker.
+  const shown = new Set([industry, pakke].filter(Boolean).map((v) => String(v).toLowerCase()));
+  const chips = tags.filter((t) => !shown.has(t.toLowerCase()) && !isCaseMarkerTag(t));
   const indexHref = workIndexHref(language);
   const indexLabel = language === "no" ? "Kundecaser" : language === "sv" ? "Kundcase" : language === "da" ? "Kundecases" : language === "de" ? "Referenzen" : "Case studies";
   return (
@@ -66,8 +73,8 @@ export default function CaseStudyHero({
           </div>
         )}
 
-        {(industry || pakke || clientLogo?.url) && (
-          <div className="mb-[18px] flex items-center gap-2">
+        {(industry || pakke || chips.length > 0 || clientLogo?.url) && (
+          <div className="mb-[18px] flex flex-wrap items-center gap-2">
             {industry && (
               <span className="inline-flex items-center rounded-[6px] bg-sc-cyan-50 px-3 py-1.5 text-xs font-semibold text-sc-cyan-700">
                 {industry}
@@ -78,6 +85,14 @@ export default function CaseStudyHero({
                 {pakke}
               </span>
             )}
+            {chips.map((tag) => (
+              <span
+                key={tag}
+                className="inline-flex items-center rounded-[6px] border border-sc-ink-200 px-3 py-1.5 text-xs font-semibold text-sc-ink-600"
+              >
+                {tag}
+              </span>
+            ))}
             {clientLogo?.url && (
               <Image
                 src={sanityImg(clientLogo.url, 240) as string}

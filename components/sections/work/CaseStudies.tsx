@@ -5,6 +5,7 @@ import type { CaseCard } from './CaseStudiesGrid'
 import { ensureInternalHref, hrefFor } from '@/lib/routes'
 import { sanityImg } from '@/lib/sanityImage'
 import { ui } from '@/components/integrations/labels'
+import { isCaseMarkerTag, tagLabels, type RawTag } from '@/lib/caseTags'
 
 interface Study {
   title?: string
@@ -29,6 +30,7 @@ export interface CasePost {
   excerpt?: string
   imageUrl?: string
   publishedAt?: string
+  tags?: RawTag[]
 }
 
 export interface CaseStudiesData {
@@ -170,8 +172,13 @@ export function buildCaseItems(caseStudies: CaseStudiesData | undefined, allCase
   for (const p of byLanguage(posts)) {
     if (!p.slug || isCovered(p.slug, p.title)) continue
     cover(p.slug, p.title)
+    // A post has no industry field. Its first tag after the case marker names
+    // the client («Level Up», «Clubassist»), which keeps the jump chip short
+    // instead of falling back to the whole title.
+    const clientTag = tagLabels(p.tags).find((label) => !isCaseMarkerTag(label))
     items.push({
       id: anchorId(p.title || p.slug, used),
+      client: clientTag,
       title: (p.title ?? '').trim(),
       tags: [],
       summary: p.excerpt,

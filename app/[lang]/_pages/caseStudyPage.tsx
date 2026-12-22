@@ -5,6 +5,7 @@ import { CaseStudyPageSectionRenderer } from "@/components/pageSectionRenderers/
 import { getCaseStudyBySlugCached } from "@/lib/sanity/cachedDocuments";
 import { getLanguageFromParams } from "@/lib/language";
 import { notFound } from "next/navigation";
+import { tagLabels, type RawTag } from "@/lib/caseTags";
 
 interface SanityCaseStudy {
   _id?: string | null;
@@ -15,7 +16,7 @@ interface SanityCaseStudy {
   excerpt?: string | null;
   metaDescription?: string | null;
   publishedAt?: string | null;
-  tags?: (string | null)[] | null;
+  tags?: RawTag[] | null;
   heroImage?: {
     asset?: { _id?: string; url?: string; metadata?: { dimensions?: { width: number; height: number } } } | null;
     alt?: string | null;
@@ -89,6 +90,7 @@ export default async function CaseStudyPage({
           heroImage={heroImage}
           industry={data.industry}
           pakke={data.pakke}
+          tags={tagLabels(data.tags)}
           breadcrumbLeaf={breadcrumbLeafFrom(data.title, data.partner)}
           language={data.language ?? language}
         />
@@ -98,7 +100,6 @@ export default async function CaseStudyPage({
           partner={data.partner}
           previousPlatform={data.previousPlatform}
           products={data.products}
-          tags={data.tags}
           ctaText={data.ctaText}
           relatedCaseStudies={data.relatedCaseStudies}
           language={data.language ?? language}
