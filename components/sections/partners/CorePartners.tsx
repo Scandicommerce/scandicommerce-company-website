@@ -1,5 +1,6 @@
 import { ui } from '@/components/integrations/labels'
 import { categoryTitle, partnerLang, type PartnerEntry } from '@/lib/partnersCatalog'
+import { SHOPIFY_PARTNER_BADGE } from '@/lib/schema/organizationConfig'
 import PartnerLogo from './PartnerLogo'
 
 const T = {
@@ -39,6 +40,10 @@ export default function CorePartners({ partners, lang = 'no' }: { partners: Part
               </div>
               <span className="inline-flex w-fit items-center rounded-md bg-sc-cyan-500/15 px-2.5 py-1 text-xs font-medium text-sc-cyan-200">{p.badge}</span>
               <p className="m-0 text-[14px] leading-relaxed text-sc-ink-200">{p.together}</p>
+              {p.slug === 'shopify' && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={SHOPIFY_PARTNER_BADGE.path} alt="Shopify Gold Partner" width={SHOPIFY_PARTNER_BADGE.width} height={SHOPIFY_PARTNER_BADGE.height} loading="lazy" className="mt-auto block h-auto w-full max-w-[170px]" />
+              )}
             </li>
           ))}
         </ul>

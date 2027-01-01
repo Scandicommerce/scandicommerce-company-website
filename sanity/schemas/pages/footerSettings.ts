@@ -135,7 +135,7 @@ export const footerSettings = defineType({
       title: "Bottom Section",
       type: "object",
       fields: [
-        defineField({ name: "badgeText", title: "Badge Text", type: "string", initialValue: "Shopify Plus Partner" }),
+        defineField({ name: "badgeText", title: "Badge Text", type: "string", initialValue: "Shopify Gold Partner" }),
         defineField({ name: "orgNumber", title: "Organization Number", type: "string" }),
         defineField({
           name: "legalLinks",

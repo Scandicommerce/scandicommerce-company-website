@@ -264,7 +264,7 @@ export const servicesOverview: ServicesOverview = {
   ],
   faq: [
     { question: 'Hva er forskjellen på en tjeneste og en pakke?', answer: 'Tjenestene er prosjekter med start og slutt: ny butikk, migrering, ordreportal eller utvikling. Pakkene er løpende drift og videreutvikling etterpå, til fast månedspris.' },
-    { question: 'Jobber dere bare med Shopify?', answer: 'Ja. Vi er Shopify Plus-partner og bygger alt på Shopify. Det gjør oss gode på det, og ærlige når Shopify ikke passer.' },
+    { question: 'Jobber dere bare med Shopify?', answer: 'Ja. Vi er Shopify Gold Partner og bygger alt på Shopify. Det gjør oss gode på det, og ærlige når Shopify ikke passer.' },
     { question: 'Hvor fort kan dere starte?', answer: 'Kartleggingen kan vi ta denne uken. Oppstart på prosjekt er vanligvis innen to til fire uker, avhengig av hva som er klart hos dere.' },
     { question: 'Kan vi kombinere flere tjenester?', answer: 'Ja, og det er vanlig. En migrering med ny ordreportal, eller en ny butikk med en konfigurator, prises som ett prosjekt med én tidsplan.' },
   ],
@@ -469,7 +469,7 @@ export const servicesOverviewEn: ServicesOverview = {
   ],
   faq: [
     { question: 'What is the difference between a service and a package?', answer: 'The services are projects with a start and an end: a new store, a migration, an order portal or development. The packages are ongoing operations and development afterwards, at a fixed monthly price.' },
-    { question: 'Do you only work with Shopify?', answer: 'Yes. We are a Shopify Plus partner and build everything on Shopify. It makes us good at it, and honest when Shopify is not the right fit.' },
+    { question: 'Do you only work with Shopify?', answer: 'Yes. We are a Shopify Gold Partner and build everything on Shopify. It makes us good at it, and honest when Shopify is not the right fit.' },
     { question: 'How soon can you start?', answer: 'We can do the discovery session this week. Project kick-off is usually within two to four weeks, depending on what is ready on your side.' },
     { question: 'Can we combine several services?', answer: 'Yes, and it is common. A migration with a new order portal, or a new store with a configurator, is priced as one project with one timeline.' },
   ],
@@ -669,7 +669,7 @@ export const servicesOverviewSv: ServicesOverview = {
   ],
   faq: [
     { question: 'Vad är skillnaden mellan en tjänst och ett paket?', answer: 'Tjänsterna är projekt med start och slut: en ny butik, en migrering, en orderportal eller utveckling. Paketen är löpande drift och vidareutveckling efteråt, till fast månadspris.' },
-    { question: 'Arbetar ni bara med Shopify?', answer: 'Ja. Vi är Shopify Plus-partner och bygger allt på Shopify. Det gör oss bra på det, och ärliga när Shopify inte passar.' },
+    { question: 'Arbetar ni bara med Shopify?', answer: 'Ja. Vi är Shopify Gold Partner och bygger allt på Shopify. Det gör oss bra på det, och ärliga när Shopify inte passar.' },
     { question: 'Hur snabbt kan ni börja?', answer: 'Kartläggningen kan vi ta den här veckan. Projektstart sker vanligtvis inom två till fyra veckor, beroende på vad som är klart hos er.' },
     { question: 'Kan vi kombinera flera tjänster?', answer: 'Ja, och det är vanligt. En migrering med ny orderportal, eller en ny butik med en konfigurator, prissätts som ett projekt med en tidsplan.' },
   ],
@@ -869,7 +869,7 @@ export const servicesOverviewDa: ServicesOverview = {
   ],
   faq: [
     { question: 'Hvad er forskellen på en ydelse og en pakke?', answer: 'Ydelserne er projekter med start og slut: en ny webshop, en migrering, en ordreportal eller udvikling. Pakkerne er løbende drift og videreudvikling bagefter, til fast månedspris.' },
-    { question: 'Arbejder I kun med Shopify?', answer: 'Ja. Vi er Shopify Plus-partner og bygger alt på Shopify. Det gør os gode til det, og ærlige når Shopify ikke passer.' },
+    { question: 'Arbejder I kun med Shopify?', answer: 'Ja. Vi er Shopify Gold Partner og bygger alt på Shopify. Det gør os gode til det, og ærlige når Shopify ikke passer.' },
     { question: 'Hvor hurtigt kan I starte?', answer: 'Afklaringen kan vi tage i denne uge. Projektstart er typisk inden for to til fire uger, afhængigt af hvad der er klar hos jer.' },
     { question: 'Kan vi kombinere flere ydelser?', answer: 'Ja, og det er almindeligt. En migrering med ny ordreportal, eller en ny webshop med en konfigurator, prissættes som ét projekt med én tidsplan.' },
   ],
@@ -1069,7 +1069,7 @@ export const servicesOverviewDe: ServicesOverview = {
   ],
   faq: [
     { question: 'Was ist der Unterschied zwischen einer Leistung und einem Paket?', answer: 'Die Leistungen sind Projekte mit Anfang und Ende: ein neuer Shop, eine Migration, ein Bestellportal oder Entwicklung. Die Pakete sind der laufende Betrieb und die Weiterentwicklung danach, zum festen Monatspreis.' },
-    { question: 'Arbeiten Sie nur mit Shopify?', answer: 'Ja. Wir sind Shopify-Plus-Partner und bauen alles auf Shopify. Das macht uns gut darin, und ehrlich, wenn Shopify nicht passt.' },
+    { question: 'Arbeiten Sie nur mit Shopify?', answer: 'Ja. Wir sind Shopify Gold Partner und bauen alles auf Shopify. Das macht uns gut darin, und ehrlich, wenn Shopify nicht passt.' },
     { question: 'Wie schnell können Sie starten?', answer: 'Die Analyse können wir noch diese Woche machen. Der Projektstart liegt in der Regel innerhalb von zwei bis vier Wochen, je nachdem, was auf Ihrer Seite bereit ist.' },
     { question: 'Können wir mehrere Leistungen kombinieren?', answer: 'Ja, und das ist üblich. Eine Migration mit neuem Bestellportal, oder ein neuer Shop mit Konfigurator, wird als ein Projekt mit einem Zeitplan bepreist.' },
   ],

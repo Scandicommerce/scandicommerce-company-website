@@ -9,7 +9,7 @@ import { siteForHost } from '@/lib/site-config'
  * /opengraph-image on both origins. Pages with a CMS og:image override it.
  */
 export const runtime = 'nodejs'
-export const alt = 'scandicommerce – Shopify Plus agency'
+export const alt = 'scandicommerce – Shopify Gold Partner agency'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -50,7 +50,7 @@ export default async function OpenGraphImage() {
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
           <div style={{ fontSize: 60, fontWeight: 700, lineHeight: 1.1, letterSpacing: -2, maxWidth: 980 }}>
-            {isNo ? 'Shopify Plus-byrå i Oslo' : 'Shopify Plus partner agency in Oslo, Norway'}
+            {isNo ? 'Shopify Gold Partner-byrå i Oslo' : 'Shopify Gold Partner agency in Oslo, Norway'}
           </div>
           <div style={{ fontSize: 28, color: '#8fe9f0', maxWidth: 980 }}>
             {isNo

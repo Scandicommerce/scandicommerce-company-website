@@ -13,8 +13,8 @@ const BRAND = 'scandicommerce'
 
 /** Last-resort description per site (siteSettings.defaultMetaDescription wins when set). */
 const DEFAULT_DESCRIPTION: Record<string, string> = {
-  no: 'Scandicommerce er et Shopify Plus-byrå i Oslo med fastpris: bygging, migrering og drift av nettbutikker med integrasjoner mot Vipps, 24SevenOffice, Tripletex og Bring.',
-  com: 'scandicommerce is a Shopify Plus partner agency in Oslo, Norway: headed and headless Shopify builds, platform migrations and Nordic integrations at fixed prices.',
+  no: 'Scandicommerce er et Shopify Gold Partner-byrå i Oslo med fastpris: bygging, migrering og drift av nettbutikker med integrasjoner mot Vipps, 24SevenOffice, Tripletex og Bring.',
+  com: 'scandicommerce is a Shopify Gold Partner agency in Oslo, Norway: headed and headless Shopify builds, platform migrations and Nordic integrations at fixed prices.',
 }
 const DEFAULT_TITLE_TEMPLATE = `%s | ${BRAND}`
 

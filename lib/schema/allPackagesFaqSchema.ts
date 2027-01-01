@@ -24,7 +24,7 @@ export const ALL_PACKAGES_FAQ_JSON_LD_ITEMS: readonly FaqItem[] = [
   {
     question: 'What is scandicommerce?',
     answer:
-      'scandicommerce is a Norwegian Shopify Plus partner agency based in Oslo, Norway, that sells productized e-commerce services at fixed, transparent prices to brands across Norway and the Nordics. The team delivers headed Shopify Online Store themes and headless storefronts using Sanity, the Shopify Storefront API, and Hydrogen, and supports growth with email automation, systems integrations, migrations, conversion rate optimization, technical SEO, and ongoing retainers.',
+      'scandicommerce is a Norwegian Shopify Gold Partner agency based in Oslo, Norway, that sells productized e-commerce services at fixed, transparent prices to brands across Norway and the Nordics. The team delivers headed Shopify Online Store themes and headless storefronts using Sanity, the Shopify Storefront API, and Hydrogen, and supports growth with email automation, systems integrations, migrations, conversion rate optimization, technical SEO, and ongoing retainers.',
   },
   {
     question: 'Does scandicommerce build headless Shopify stores?',

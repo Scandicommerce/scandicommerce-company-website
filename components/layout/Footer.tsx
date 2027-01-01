@@ -4,6 +4,7 @@ import ManageCookiesLink from '@/components/tracking/ManageCookiesLink'
 import NewsletterForm from '@/components/ui/NewsletterForm'
 import { FaLinkedinIn, FaTwitter, FaInstagram, FaFacebookF, FaYoutube, FaGithub } from 'react-icons/fa'
 import { defaultFooterColumns, isLive } from '@/lib/navigation'
+import { SHOPIFY_PARTNER_BADGE } from '@/lib/schema/organizationConfig'
 
 interface FooterLink {
   label?: string
@@ -63,7 +64,7 @@ const defaultConnectSection = {
 }
 
 const defaultBottomSection = {
-  badgeText: 'Shopify Plus Partner',
+  badgeText: 'Shopify Gold Partner',
   orgNumber: 'Org.nr: 123 456 789',
   legalLinks: [
     { label: 'Personvern', href: '/legal/personvern', slug: null },
@@ -122,6 +123,15 @@ export default function Footer({ settings, language }: FooterProps) {
               {bottomSection.badgeText && bottomSection.orgNumber && <br />}
               {bottomSection.orgNumber}
             </p>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={SHOPIFY_PARTNER_BADGE.path}
+              alt="Shopify Gold Partner"
+              width={SHOPIFY_PARTNER_BADGE.width}
+              height={SHOPIFY_PARTNER_BADGE.height}
+              loading="lazy"
+              className="mt-4 block h-auto w-[150px] lg:w-[170px]"
+            />
 
             {/* Newsletter signup (reusable block, footer variant) */}
             {settings?.newsletter?.overskrift && (
