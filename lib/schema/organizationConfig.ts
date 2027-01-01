@@ -6,7 +6,7 @@ export const ORGANIZATION_BRAND_NAME = 'scandicommerce'
 
 /** WebSite JSON-LD (homepage): shorter blurb than Organization `description`. */
 export const WEB_SITE_DESCRIPTION =
-  'scandicommerce is a Shopify Plus partner agency in Oslo, Norway, that serves Norway and the wider Nordics with fixed-price, productized e-commerce services. The team ships headed Shopify Online Store experiences and headless storefronts using Sanity, the Shopify Storefront API, and Hydrogen, and ties the stack to growth with email automation, CRO, technical SEO, migrations, and ongoing retainers.'
+  'scandicommerce is a Shopify Gold Partner agency in Oslo, Norway, that serves Norway and the wider Nordics with fixed-price, productized e-commerce services. The team ships headed Shopify Online Store experiences and headless storefronts using Sanity, the Shopify Storefront API, and Hydrogen, and ties the stack to growth with email automation, CRO, technical SEO, migrations, and ongoing retainers.'
 
 export const WEB_SITE_ALTERNATE_NAME = 'scandicommerce.no'
 
@@ -17,7 +17,7 @@ export const ORGANIZATION_LEGAL_NAME = 'scandicommerce'
 export const ORGANIZATION_ALTERNATE_NAMES = ['scandicommerce.no', 'Scandicommerce AS'] as const
 
 export const ORGANIZATION_DESCRIPTION =
-  'scandicommerce is a Norwegian Shopify Plus partner agency based in Oslo that delivers productized e-commerce services at fixed prices with no billable hours. The team serves brands across Norway and the Nordics by combining headed Shopify Online Store themes with headless commerce programs that use Sanity as a headless CMS, Shopify’s Storefront API, and Shopify Hydrogen for custom frontends. Core services include full store builds and migrations from WooCommerce, Magento, and Drupal Commerce to Shopify Plus, conversion rate optimization, technical SEO, custom Liquid theme development, third-party app integrations, email and marketing automation, performance optimization, AI-driven personalization, and ongoing retainer support. Every engagement is packaged as transparent, fixed-price tiers from a 10,000 NOK/month Growth plan to a 30,000+ NOK/month Enterprise plan, without binding contracts. scandicommerce supports more than 20 Norwegian e-commerce brands and has helped clients generate more than €12 million in revenue.'
+  'scandicommerce is a Norwegian Shopify Gold Partner agency based in Oslo that delivers productized e-commerce services at fixed prices with no billable hours. The team serves brands across Norway and the Nordics by combining headed Shopify Online Store themes with headless commerce programs that use Sanity as a headless CMS, Shopify’s Storefront API, and Shopify Hydrogen for custom frontends. Core services include full store builds and migrations from WooCommerce, Magento, and Drupal Commerce to Shopify Plus, conversion rate optimization, technical SEO, custom Liquid theme development, third-party app integrations, email and marketing automation, performance optimization, AI-driven personalization, and ongoing retainer support. Every engagement is packaged as transparent, fixed-price tiers from a 10,000 NOK/month Growth plan to a 30,000+ NOK/month Enterprise plan, without binding contracts. scandicommerce supports more than 20 Norwegian e-commerce brands and has helped clients generate more than €12 million in revenue.'
 
 export const ORGANIZATION_TELEPHONE = '+4733394000'
 
@@ -91,7 +91,16 @@ export const ORGANIZATION_KNOWS_ABOUT = [
   'AI-assisted merchandising and personalization experiments are applied responsibly with clear measurement plans tied to revenue outcomes.',
 ] as const
 
-export const ORGANIZATION_SLOGAN = 'Shopify Plus-byrå i Norge med fastpris pakker'
+export const ORGANIZATION_SLOGAN = 'Shopify Gold Partner-byrå i Norge med fastprispakker'
+
+/** Shopify partner tier, emitted as `hasCredential` on the Organization node. */
+export const ORGANIZATION_SHOPIFY_PARTNER_TIER = 'Shopify Gold Partner'
+
+export const SHOPIFY_PARTNER_BADGE = {
+  path: '/images/badges/shopify-gold-partner-badge.png',
+  width: 480,
+  height: 235,
+} as const
 
 export const ORGANIZATION_FOUNDERS = [
   { '@type': 'Person', name: 'Christian Fredrik Konow', jobTitle: 'Founder & CEO' },
@@ -127,7 +136,7 @@ export const ORGANIZATION_SERVICE_PACKAGES = [
     slug: 'enterprise',
     name: 'Enterprise',
     description:
-      'Fully tailored Shopify Plus partnership for large-scale e-commerce operations. Includes everything in Premium plus advanced AI integration, multi-store management across markets, custom Shopify app development, headless commerce architecture with Sanity or Hydrogen, international expansion support, and a dedicated success manager. Built for high-volume businesses with complex catalogs and multi-market needs.',
+      'Fully tailored partnership on Shopify Plus for large-scale e-commerce operations. Includes everything in Premium plus advanced AI integration, multi-store management across markets, custom Shopify app development, headless commerce architecture with Sanity or Hydrogen, international expansion support, and a dedicated success manager. Built for high-volume businesses with complex catalogs and multi-market needs.',
     price: '30000',
   },
 ] as const

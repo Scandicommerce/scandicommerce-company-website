@@ -22,7 +22,7 @@ export interface PartnerEntry {
   slug: string
   name: string
   category: PartnerCategoryKey
-  /** Formal relationship, shown as a tag: "Shopify Plus Partner", "Formell avtale" … */
+  /** Formal relationship, shown as a tag: "Shopify Gold Partner", "Formell avtale" … */
   badge: string
   badgeEn: string
   /** Core partners are the ones we build nearly everything with. */
@@ -52,7 +52,7 @@ export const partnerCategories: { key: PartnerCategoryKey; title: string; titleE
 ]
 
 export const partnerCatalog: PartnerEntry[] = [
-  { slug: "shopify", name: "Shopify", category: "plattform", badge: "Shopify Plus Partner", badgeEn: "Shopify Plus Partner", core: true, why: "Hele selskapet er bygget rundt plattformen. Plus Partner siden 2024, med direkte partnerkontakter og prioritert support.", whyEn: "The whole company is built around the platform. Plus Partner since 2024, with direct partner contacts and priority support.", together: "Vi legger til det Shopify ikke dekker selv i Norge: ERP-integrasjoner og kasselov-compliance med Nexus POS.", togetherEn: "We add what Shopify does not cover itself in Norway: ERP integrations and cash register compliance with Nexus POS.", logo: "/images/partners/shopify.png" },
+  { slug: "shopify", name: "Shopify", category: "plattform", badge: "Shopify Gold Partner", badgeEn: "Shopify Gold Partner", core: true, why: "Hele selskapet er bygget rundt plattformen. Gold Partner, og Shopify-partner siden 2024, med direkte partnerkontakter og prioritert support.", whyEn: "The whole company is built around the platform. Gold Partner, and a Shopify partner since 2024, with direct partner contacts and priority support.", together: "Vi legger til det Shopify ikke dekker selv i Norge: ERP-integrasjoner og kasselov-compliance med Nexus POS.", togetherEn: "We add what Shopify does not cover itself in Norway: ERP integrations and cash register compliance with Nexus POS.", logo: "/images/partners/shopify.png" },
   { slug: "make", name: "Make", category: "plattform", badge: "Sertifisert partner", badgeEn: "Certified partner", core: true, why: "Integrasjonslaget mellom Shopify og Tripletex, PowerOffice og Business Central.", whyEn: "The integration layer between Shopify and Tripletex, PowerOffice and Business Central.", together: "Integrasjoner til fastpris, levert raskt – uten skreddersydd kode du må vedlikeholde selv.", togetherEn: "Fixed-price integrations, delivered fast – without custom code you have to maintain yourself.", logo: "/images/partners/make.png" },
   { slug: "anthropic", name: "Anthropic", category: "plattform", badge: "Partner · Startup-programmet", badgeEn: "Partner · Startup programme", core: false, why: "Anthropic-partner og med i deres startup-program.", whyEn: "Anthropic partner and a member of their startup programme.", together: "Vi bruker Claude i hele leveransen og bygger AI inn i løsningene til kundene våre – for raskere levering og smartere drift.", togetherEn: "We use Claude across the whole delivery and build AI into our customers' solutions – for faster delivery and smarter operations.", logo: "/images/partners/anthropic.webp" },
   { slug: "sanity", name: "Sanity", category: "plattform", badge: "Teknologipartner", badgeEn: "Technology partner", core: false, why: "Headless CMS i Hydrogen-prosjekter, med et innholdslag redaktørene faktisk klarer å bruke.", whyEn: "Headless CMS in Hydrogen projects, with a content layer editors can actually use.", together: "Vi anbefaler headless bare når det gir mening for butikken din.", togetherEn: "We only recommend headless when it makes sense for your store.", logo: "/images/partners/sanity.png" },
@@ -113,7 +113,7 @@ export interface PartnerCopy {
  */
 export const partnerTranslations: Record<Exclude<PartnerLang, 'no' | 'en'>, Record<string, PartnerCopy>> = {
   sv: {
-    "shopify": { badge: "Shopify Plus Partner", why: "Hela företaget är byggt runt plattformen. Plus Partner sedan 2024, med direkta partnerkontakter och prioriterad support.", together: "Vi lägger till det Shopify inte täcker själva i Norge: ERP-integrationer och kassalagsefterlevnad med Nexus POS." },
+    "shopify": { badge: "Shopify Gold Partner", why: "Hela företaget är byggt runt plattformen. Gold Partner, och Shopify-partner sedan 2024, med direkta partnerkontakter och prioriterad support.", together: "Vi lägger till det Shopify inte täcker själva i Norge: ERP-integrationer och kassalagsefterlevnad med Nexus POS." },
     "make": { badge: "Certifierad partner", why: "Integrationslagret mellan Shopify och Tripletex, PowerOffice och Business Central.", together: "Integrationer till fast pris, levererade snabbt – utan skräddarsydd kod du måste underhålla själv." },
     "anthropic": { badge: "Partner · Startup-programmet", why: "Anthropic-partner och med i deras startup-program.", together: "Vi använder Claude i hela leveransen och bygger in AI i våra kunders lösningar – för snabbare leverans och smartare drift." },
     "sanity": { badge: "Teknikpartner", why: "Headless CMS i Hydrogen-projekt, med ett innehållslager redaktörerna faktiskt klarar av att använda.", together: "Vi rekommenderar headless bara när det är vettigt för din butik." },
@@ -161,7 +161,7 @@ export const partnerTranslations: Record<Exclude<PartnerLang, 'no' | 'en'>, Reco
     "profitmetrics-reprice-og-circklewise": { badge: "Vid behov", why: "Analys, prisintelligens och affiliate.", together: "Specialister vi tar in när din butik behöver det." },
   },
   da: {
-    "shopify": { badge: "Shopify Plus Partner", why: "Hele virksomheden er bygget op omkring platformen. Plus Partner siden 2024, med direkte partnerkontakter og prioriteret support.", together: "Vi tilføjer det, Shopify ikke selv dækker i Norge: ERP-integrationer og kasselov-compliance med Nexus POS." },
+    "shopify": { badge: "Shopify Gold Partner", why: "Hele virksomheden er bygget op omkring platformen. Gold Partner, og Shopify-partner siden 2024, med direkte partnerkontakter og prioriteret support.", together: "Vi tilføjer det, Shopify ikke selv dækker i Norge: ERP-integrationer og kasselov-compliance med Nexus POS." },
     "make": { badge: "Certificeret partner", why: "Integrationslaget mellem Shopify og Tripletex, PowerOffice og Business Central.", together: "Integrationer til fast pris, leveret hurtigt – uden skræddersyet kode, du selv skal vedligeholde." },
     "anthropic": { badge: "Partner · Startup-programmet", why: "Anthropic-partner og med i deres startup-program.", together: "Vi bruger Claude i hele leverancen og bygger AI ind i vores kunders løsninger – for hurtigere levering og smartere drift." },
     "sanity": { badge: "Teknologipartner", why: "Headless CMS i Hydrogen-projekter, med et indholdslag redaktørerne faktisk kan finde ud af at bruge.", together: "Vi anbefaler kun headless, når det giver mening for din butik." },
@@ -209,7 +209,7 @@ export const partnerTranslations: Record<Exclude<PartnerLang, 'no' | 'en'>, Reco
     "profitmetrics-reprice-og-circklewise": { badge: "Efter behov", why: "Analyse, prisintelligens og affiliate.", together: "Specialister, vi henter ind, når din butik har brug for det." },
   },
   de: {
-    "shopify": { badge: "Shopify Plus Partner", why: "Das ganze Unternehmen ist um die Plattform herum aufgebaut. Plus Partner seit 2024, mit direkten Partnerkontakten und priorisiertem Support.", together: "Wir ergänzen, was Shopify in Norwegen selbst nicht abdeckt: ERP-Integrationen und Kassengesetz-Compliance mit Nexus POS." },
+    "shopify": { badge: "Shopify Gold Partner", why: "Das ganze Unternehmen ist um die Plattform herum aufgebaut. Gold Partner und seit 2024 Shopify-Partner, mit direkten Partnerkontakten und priorisiertem Support.", together: "Wir ergänzen, was Shopify in Norwegen selbst nicht abdeckt: ERP-Integrationen und Kassengesetz-Compliance mit Nexus POS." },
     "make": { badge: "Zertifizierter Partner", why: "Die Integrationsschicht zwischen Shopify und Tripletex, PowerOffice und Business Central.", together: "Integrationen zum Festpreis, schnell geliefert – ohne maßgeschneiderten Code, den Sie selbst pflegen müssen." },
     "anthropic": { badge: "Partner · Startup-Programm", why: "Anthropic-Partner und Mitglied im Startup-Programm.", together: "Wir nutzen Claude in der gesamten Lieferung und bauen KI in die Lösungen unserer Kunden ein – für schnellere Lieferung und smarteren Betrieb." },
     "sanity": { badge: "Technologiepartner", why: "Headless CMS in Hydrogen-Projekten, mit einer Inhaltsebene, die Redakteure tatsächlich bedienen können.", together: "Wir empfehlen Headless nur, wenn es für Ihren Shop sinnvoll ist." },

@@ -113,7 +113,7 @@ function PackageCard({ pkg, labels, featured, isNo }: { pkg: Package; labels: La
       <div className="mt-auto flex flex-col items-stretch gap-3 pt-1">
         <LocalizedLink
           href={bookHref}
-          className={`inline-flex min-h-[48px] items-center justify-center rounded-full px-6 text-[15px] font-semibold transition-colors ${featured ? 'bg-sc-cyan-300 text-sc-ink-900 hover:bg-sc-cyan-200' : 'bg-sc-ink-900 text-white hover:bg-sc-ink-700'}`}
+          className={`inline-flex min-h-[46px] items-center justify-center rounded-lg px-[22px] py-3 text-sm font-semibold tracking-[0.02em] transition-colors ${featured ? 'bg-sc-cyan-300 text-sc-ink-900 hover:bg-sc-cyan-200' : 'bg-sc-ink-900 text-white hover:bg-sc-ink-700'}`}
         >
           {labels.bookCall}
         </LocalizedLink>

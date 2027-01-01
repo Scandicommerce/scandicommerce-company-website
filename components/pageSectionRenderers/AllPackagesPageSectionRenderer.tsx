@@ -13,7 +13,7 @@ function BookCallBand({ lang }: { lang: string }) {
           <h2 className="m-0 text-[30px] font-bold leading-tight tracking-[-0.02em] lg:text-[36px]">Usikker på nivå?</h2>
           <p className="m-0 text-[17px] text-sc-ink-300">På 30 minutter går vi gjennom butikken din og anbefaler pakken som passer. Uforpliktende.</p>
         </div>
-        <a href={contactHref(lang)} className="inline-flex min-h-[52px] items-center rounded-full bg-sc-cyan-300 px-7 font-semibold text-sc-ink-900 transition-colors hover:bg-sc-cyan-200">
+        <a href={contactHref(lang)} className="inline-flex min-h-[46px] items-center justify-center rounded-lg bg-sc-cyan-300 px-[22px] py-3 text-sm font-semibold tracking-[0.02em] text-sc-ink-900 transition-colors hover:bg-sc-cyan-200">
           Book en samtale
         </a>
       </div>

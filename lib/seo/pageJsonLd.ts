@@ -107,7 +107,7 @@ function buildServiceNode(opts: {
     '@id': `${pageUrl}#service`,
     name,
     url: pageUrl,
-    serviceType: 'Shopify Plus agency services',
+    serviceType: 'Shopify Gold Partner agency services',
     provider: { '@id': organizationSchemaId(origin) },
     areaServed: [{ '@type': 'Country', name: 'Norway' }, { '@type': 'Place', name: 'Nordics' }],
     ...(description && { description: toPlainTextForSchema(description, 5000) }),

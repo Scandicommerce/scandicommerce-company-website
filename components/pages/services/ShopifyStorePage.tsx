@@ -66,7 +66,7 @@ const COPY: Record<ServiceLang, Copy> = {
         { text: 'Book møte', link: '/kontakt', variant: 'primary' },
         { text: 'Se pakker og priser', link: '/tjenester/alle-pakker', variant: 'secondary' },
       ],
-      highlights: ['Shopify Plus-partner', 'Fast pris', 'Over 50 norske merkevarer'],
+      highlights: ['Shopify Gold Partner', 'Fast pris', 'Over 50 norske merkevarer'],
     },
     included: {
       whyShopifyTitle: 'Dette får du',
@@ -115,7 +115,7 @@ const COPY: Record<ServiceLang, Copy> = {
         { text: 'Book a meeting', link: '/contact', variant: 'primary' },
         { text: 'See packages and pricing', link: '/services/all-packages', variant: 'secondary' },
       ],
-      highlights: ['Shopify Plus partner', 'Fixed price', 'Over 50 Nordic brands'],
+      highlights: ['Shopify Gold Partner', 'Fixed price', 'Over 50 Nordic brands'],
     },
     included: {
       whyShopifyEyebrow: 'What you get',
@@ -166,7 +166,7 @@ const COPY: Record<ServiceLang, Copy> = {
         { text: 'Boka möte', link: '/contact', variant: 'primary' },
         { text: 'Se paket och priser', link: '/services/all-packages', variant: 'secondary' },
       ],
-      highlights: ['Shopify Plus-partner', 'Fast pris', 'Över 50 nordiska varumärken'],
+      highlights: ['Shopify Gold Partner', 'Fast pris', 'Över 50 nordiska varumärken'],
     },
     included: {
       whyShopifyEyebrow: 'Det här får ni',
@@ -217,7 +217,7 @@ const COPY: Record<ServiceLang, Copy> = {
         { text: 'Book møde', link: '/contact', variant: 'primary' },
         { text: 'Se pakker og priser', link: '/services/all-packages', variant: 'secondary' },
       ],
-      highlights: ['Shopify Plus-partner', 'Fast pris', 'Over 50 nordiske brands'],
+      highlights: ['Shopify Gold Partner', 'Fast pris', 'Over 50 nordiske brands'],
     },
     included: {
       whyShopifyEyebrow: 'Det får I',
@@ -268,7 +268,7 @@ const COPY: Record<ServiceLang, Copy> = {
         { text: 'Termin vereinbaren', link: '/contact', variant: 'primary' },
         { text: 'Pakete und Preise ansehen', link: '/services/all-packages', variant: 'secondary' },
       ],
-      highlights: ['Shopify-Plus-Partner', 'Festpreis', 'Über 50 nordische Marken'],
+      highlights: ['Shopify Gold Partner', 'Festpreis', 'Über 50 nordische Marken'],
     },
     included: {
       whyShopifyEyebrow: 'Das bekommen Sie',

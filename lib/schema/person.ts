@@ -8,7 +8,7 @@ import { toPlainTextForSchema } from './plainText'
 const PERSON_DESCRIPTION_MAX = 4000
 
 const COMPANY_CONTEXT_BLURB =
-  'a Shopify Plus partner agency headquartered in Oslo, Norway, that serves brands across Norway and the Nordics with both headed Shopify Online Store themes and headless commerce using Sanity, the Shopify Storefront API, Hydrogen, and email automation'
+  'a Shopify Gold Partner agency headquartered in Oslo, Norway, that serves brands across Norway and the Nordics with both headed Shopify Online Store themes and headless commerce using Sanity, the Shopify Storefront API, Hydrogen, and email automation'
 
 function personNodeFragmentId(name: string, personIndex: number): string {
   const base = name

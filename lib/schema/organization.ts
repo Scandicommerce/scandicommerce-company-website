@@ -20,11 +20,13 @@ import {
   ORGANIZATION_PRICE_RANGE,
   ORGANIZATION_SERVICE_AREA,
   ORGANIZATION_SERVICE_PACKAGES,
+  ORGANIZATION_SHOPIFY_PARTNER_TIER,
   ORGANIZATION_SLOGAN,
   ORGANIZATION_TAX_ID,
   ORGANIZATION_TEAM_MEMBERS,
   ORGANIZATION_TELEPHONE,
   ORGANIZATION_VAT_ID,
+  SHOPIFY_PARTNER_BADGE,
 } from './organizationConfig'
 import { SCHEMA_ORG_CONTEXT, type JsonLdObject, type SchemaOrgImageObject } from './types'
 import { normalizeHttpUrl, normalizeSiteOrigin } from './urls'
@@ -91,6 +93,13 @@ export function buildOrganizationNode(origin: string): JsonLdObject | null {
     knowsLanguage: [...ORGANIZATION_KNOWS_LANGUAGE],
     knowsAbout: [...ORGANIZATION_KNOWS_ABOUT],
     slogan: ORGANIZATION_SLOGAN,
+    hasCredential: {
+      '@type': 'EducationalOccupationalCredential',
+      name: ORGANIZATION_SHOPIFY_PARTNER_TIER,
+      credentialCategory: 'Partner tier',
+      recognizedBy: { '@type': 'Organization', name: 'Shopify', url: 'https://www.shopify.com' },
+      image: `${o}${SHOPIFY_PARTNER_BADGE.path}`,
+    },
     founder: [...ORGANIZATION_FOUNDERS],
     member: [...ORGANIZATION_TEAM_MEMBERS],
     contactPoint: [
