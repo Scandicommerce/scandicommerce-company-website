@@ -150,7 +150,7 @@ export default function PackageDetailRedesign({ pkg, tier, addOns, contactHref }
                   <span className="font-mono text-[32px] font-medium leading-none tracking-[-0.03em] text-sc-ink-900">{nb(price)}</span>
                   <span className="text-[15px] text-sc-ink-500">/mnd eks. mva</span>
                 </div>
-                <a href={bookHref} className="flex min-h-[48px] items-center justify-center rounded-full bg-sc-ink-900 px-6 font-semibold text-white">
+                <a href={bookHref} className="flex min-h-[46px] items-center justify-center rounded-lg bg-sc-ink-900 px-[22px] py-3 text-sm font-semibold tracking-[0.02em] text-white transition-colors hover:bg-sc-ink-700">
                   {bookText}
                 </a>
               </div>
@@ -293,7 +293,7 @@ export default function PackageDetailRedesign({ pkg, tier, addOns, contactHref }
                 <li className="flex gap-2"><Check />Support på e-post og chat</li>
                 <li className="flex gap-2"><Check />Ingen bindingstid</li>
               </ul>
-              <a href={bookHref} className="flex min-h-[52px] items-center justify-center rounded-full bg-sc-ink-900 px-6 text-base font-semibold text-white transition-colors hover:bg-sc-ink-700">
+              <a href={bookHref} className="flex min-h-[46px] items-center justify-center rounded-lg bg-sc-ink-900 px-[22px] py-3 text-sm font-semibold tracking-[0.02em] text-white transition-colors hover:bg-sc-ink-700">
                 {bookText}
               </a>
               <p className="m-0 text-center text-sm text-sc-ink-500">30 minutter, uforpliktende</p>
